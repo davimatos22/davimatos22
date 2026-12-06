@@ -1,38 +1,40 @@
-# Hi, I'm Davi 👋
+# Oi, eu sou o Davi 👋
 
-Student at **IFC (Instituto Federal Catarinense), Camboriú campus**, from Brazil. I know **JavaScript, HTML, CSS and Java**, and I'm learning more every day.
+Estudante do **IFC (Instituto Federal Catarinense), campus Camboriú**. Sei **JavaScript, HTML, CSS e Java** e falo **inglês em nível intermediário**. Aprendo um pouco mais todo dia.
 
-I also build bigger projects **with AI coding tools**: I come up with the idea, decide how it should work, describe it to the AI, test everything and keep fixing until it's right. That's how I made my main project below.
+Também crio projetos maiores **com ferramentas de IA para programação**: eu tenho a ideia, decido como tudo deve funcionar, explico para a IA, testo cada parte e vou corrigindo até ficar certo. Foi assim que fiz o meu projeto principal, aqui embaixo.
 
 ---
 
-## ⭐ Featured project: [Kernyx](https://github.com/davimatos22/kernyx-bots-discord)
+## ⭐ Projeto em destaque: [Kernyx](https://github.com/davimatos22/kernyx-bots-discord)
 
 <a href="https://github.com/davimatos22/kernyx-bots-discord">
   <img src="https://raw.githubusercontent.com/davimatos22/kernyx-bots-discord/main/docs/marca/banner-kex.png" alt="Kernyx" width="640">
 </a>
 
-Two Discord bots, sold as a monthly subscription to server owners:
+Dois bots de Discord, vendidos por assinatura mensal para donos de servidores:
 
-- **Kex (store):** product catalog, cart, coupons, **PIX payments** with a QR code, automatic delivery and VIP roles that expire on their own.
-- **Nyx (security):** captcha verification, anti-spam, protection against attacks on the server, backups and moderation.
-- **Web dashboard** where store owners log in with Discord and manage everything.
+- **Kex (loja):** vitrine de produtos, carrinho, cupons, **pagamento por PIX** com QR code, entrega automática e cargos VIP que vencem sozinhos.
+- **Nyx (segurança):** verificação com captcha, anti-spam, proteção contra ataques ao servidor, backups e moderação.
+- **Painel web**, onde os donos das lojas entram com o Discord e cuidam de tudo.
 
-**My part:** the idea, the brand and characters, every feature and screen, the rules for payments and security, and testing it all in real Discord servers. The code was written with **Claude Code** (an AI coding assistant), guided and reviewed by me step by step.
+**Minha parte:** a ideia, a marca e os personagens, cada função e tela, as regras de pagamento e segurança e os testes em servidores reais do Discord. O código foi escrito com o **Claude Code** (um assistente de programação com IA), guiado e revisado por mim passo a passo.
 
-Built with TypeScript, Node.js, discord.js, PostgreSQL and Prisma.
+Feito com TypeScript, Node.js, discord.js, PostgreSQL e Prisma.
 
 ---
 
-## 🛠️ What I know
+## 🛠️ O que eu sei
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 
-**Building with AI:** ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?logo=anthropic&logoColor=white)
+**Idiomas:** português (nativo) · inglês (intermediário)
 
-## 📫 Contact
+**Criando com IA:** ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?logo=anthropic&logoColor=white)
 
-Find all my links at **[linktr.ee/daviboscato](https://linktr.ee/daviboscato)**.
+## 📫 Contato
+
+Todos os meus links estão em **[linktr.ee/daviboscato](https://linktr.ee/daviboscato)**.
