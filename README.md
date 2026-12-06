@@ -2,6 +2,8 @@
 
 Estudante do **IFC (Instituto Federal Catarinense), campus Camboriú**. Sei **JavaScript, HTML, CSS e Java** e falo **inglês em nível intermediário**. Aprendo um pouco mais todo dia.
 
+🎮 **Agora estou trabalhando em projetos no Roblox.**
+
 Também crio projetos maiores **com ferramentas de IA para programação**: eu tenho a ideia, decido como tudo deve funcionar, explico para a IA, testo cada parte e vou corrigindo até ficar certo. Foi assim que fiz o meu projeto principal, aqui embaixo.
 
 ---
